@@ -164,7 +164,8 @@ Implemented the OpenPGP protocol using Cipher Feedback (CFB) mode for secure com
 
 ## 📫 Connect with Me
 
+- **Email:** rodina.mohammed.kamal@gmail.com 
 - **LinkedIn:** https://www.linkedin.com/in/rodina-mohamed-kamal/
-- **Hugging Face:** https://huggingface.co/Rodina222
 
-I'm always interested in collaborating on projects involving **Go and backend engineering, Infrastructure as Code, Generative AI, Machine Learning, and MLOps**.
+
+I'm always interested in collaborating on projects involving **Infrastructure as Code, Generative AI, Machine Learning, and MLOps**.
